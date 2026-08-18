@@ -1,0 +1,5 @@
+{
+  "name": "test1 (.NET Core 3.1 console + static HTML app)",
+  "user": "ubuntu",
+  "install": "bash .cursor/install.sh"
+}
